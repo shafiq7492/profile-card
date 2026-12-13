@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: justify; /* একটি বাম পাশে, অন্যটি ডান পাশে রাখবে */
+    gap: 20px;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* বাম পাশের বক্স সিলেক্ট */
+.left-box {
+    width: 320px;
+    padding: 25px;
+    background-color: white; /* আগের সাদা রঙ */
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.left-box h1 {
+    margin-bottom: 5px;
+    font-size: 24px;
+    color: #222;
+}
+
+.left-box h3 {
+      margin-top: 0;
+    font-size: 16px;
+    color: #3b82f6;
+}
+
+.left-box p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.skills {
+    margin: 15px 0;
+}
+
+.skills span {
+     display: inline-block;
+    background-color: #e0e7ff;
+    color: #3730a3;
+    padding: 5px 12px;
+    margin: 4px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.btn {
+   background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 14px
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+/* ডান পাশের বক্স সিলেক্ট */
+
+.right-box {
+    width: 320px;
+    padding: 25px;
+    background-color: white; /* আগের সাদা রঙ */
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.right-box h1 {
+    margin-bottom: 5px;
+    font-size: 24px;
+    color: #222;
+}
+
+.right-box h3 {
+      margin-top: 0;
+    font-size: 16px;
+    color: #3b82f6;
+}
+
+.right-box p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.skills {
+    margin: 15px 0;
+}
+
+.skills span {
+     display: inline-block;
+    background-color: #e0e7ff;
+    color: #3730a3;
+    padding: 5px 12px;
+    margin: 4px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.btn {
+   background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 14px
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+/* ডান পাশের বক্স সিলেক্ট */

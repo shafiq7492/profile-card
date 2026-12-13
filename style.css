@@ -54,7 +54,7 @@ body {
     font-weight: bold;
 }
 
-.btn {
+.btn-left {
    background-color: #3b82f6;
     color: white;
     border: none;
@@ -113,7 +113,7 @@ body {
     font-weight: bold;
 }
 
-.btn {
+.btn-right {
    background-color: #3b82f6;
     color: white;
     border: none;
@@ -128,4 +128,3 @@ body {
     background-color: #2563eb;
 }
 
-/* ডান পাশের বক্স সিলেক্ট */
